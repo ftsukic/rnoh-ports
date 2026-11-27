@@ -1,0 +1,71 @@
+{
+	"name": "@ftsukic/rnoh-keyboard-insets",
+	"description": "Keyboard insets support for React Native OpenHarmony (RNOH).",
+	"version": "1.0.0",
+	"main": "./dist/index",
+	"module": "./dist/index",
+	"types": "./src/index.ts",
+	"react-native": "src/index",
+	"source": "src/index",
+	"files": [
+		"src",
+		"dist",
+		"harmony/build-har.ps1",
+		"harmony/keyboard_insets.har",
+		"harmony/keyboard_insets/Index.ets",
+		"harmony/keyboard_insets/build-profile.json5",
+		"harmony/keyboard_insets/hvigor/hvigor-config.json5",
+		"harmony/keyboard_insets/hvigorfile.ts",
+		"harmony/keyboard_insets/oh-package.json5",
+		"harmony/keyboard_insets/src",
+		"!**/__tests__"
+	],
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/ftsukic/rnoh-ports.git",
+		"directory": "packages/rnoh-keyboard-insets"
+	},
+	"homepage": "https://github.com/ftsukic/rnoh-ports/tree/main/packages/rnoh-keyboard-insets#readme",
+	"publishConfig": {
+		"access": "public"
+	},
+	"author": "sdcx",
+	"license": "MIT",
+	"keywords": [
+		"react-native",
+		"rnoh",
+		"openharmony",
+		"keyboard-aware",
+		"keyboard-avoiding",
+		"keyboard-tool",
+		"keyboard-insets"
+	],
+	"scripts": {
+		"build": "tsc -p tsconfig.json",
+		"prepare": "npm run build",
+		"tsc": "tsc"
+	},
+	"peerDependencies": {
+		"react": ">=19.1.1",
+		"react-native": ">=0.82.1"
+	},
+	"devDependencies": {
+		"@react-native/typescript-config": "0.82.1",
+		"@types/react": "^19.1.0",
+		"react": "19.1.1",
+		"react-native": "0.82.1",
+		"typescript": "5.8.3"
+	},
+	"harmony": {
+		"codegenConfig": {
+			"specPaths": ["src/KeyboardInsetsViewHarmonyNativeComponent.ts"],
+			"version": 2
+		},
+		"autolinking": {
+			"ohPackageName": "@ftsukic/rnoh-keyboard-insets",
+			"etsPackageClassName": "KeyboardInsetsPackage",
+			"cppPackageClassName": "ReactNativeKeyboardInsetsPackage",
+			"cmakeLibraryTargetName": "rnoh__keyboard_insets"
+		}
+	}
+}

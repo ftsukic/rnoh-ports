@@ -1,0 +1,14 @@
+{
+  "name": "@ftsukic/rnoh-keyboard-insets",
+  "version": "1.0.0",
+  "description": "HarmonyOS native Fabric container for @ftsukic/rnoh-keyboard-insets",
+  "main": "Index.ets",
+  "license": "MIT",
+  "dependencies": {
+    "@rnoh/react-native-openharmony": "0.86.1"
+  },
+  "metadata": {
+    "sourceRoots": ["./src/main"]
+  },
+  "obfuscated": false
+}
