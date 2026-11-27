@@ -1,0 +1,25 @@
+11-26 08:59:43.916  3028  3028 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=initialArea seq=1 timeNs=36577313605348 api=17 heightPx=0 topPx=0
+11-26 09:01:04.282  3028  3028 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=area seq=2 timeNs=36657679085507 api=17 heightPx=987 topPx=1733
+11-26 09:01:04.284  3028  3028 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=height seq=3 timeNs=36657681398400 api=17 heightPx=987 topPx=-1
+11-26 09:01:04.285  3028  3028 I A00000/RnohKeyboardProbe: stage=cppReceive seq=3 timeNs=36657682677169 tag=54 positionDp=303.692322
+11-26 09:01:04.289  3028  3028 I A00000/RnohKeyboardProbe: stage=cppEmit seq=3 timeNs=36657685870604 tag=54 positionDp=303.692322
+11-26 09:01:49.444  3028  3028 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=area seq=4 timeNs=36702841120442 api=17 heightPx=0 topPx=0
+11-26 09:01:49.445  3028  3028 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=height seq=5 timeNs=36702842629730 api=17 heightPx=0 topPx=-1
+11-26 09:01:49.450  3028  3028 I A00000/RnohKeyboardProbe: stage=cppEmit seq=5 timeNs=36702847679308 tag=54 positionDp=0.000000
+11-26 09:01:49.450  3028  3028 I A00000/RnohKeyboardProbe: stage=cppReceive seq=5 timeNs=36702847468941 tag=54 positionDp=0.000000
+11-26 09:01:51.322  3028  3953 I A0beef/#RNOH_JS: __█__ [RnohKeyboardProbe] mode=none source=height count=7
+11-26 09:01:51.323  3028  3953 I A0beef/#RNOH_JS: __█__ [RnohKeyboardProbe] [{"stage":"frame","timeMs":36581700.192094,"wallTimeMs":1795654788303,"positionDp":0,"rootHeightDp":836.923095703125,"composerBottomDp":836.923095703125},{"stage":"frame","timeMs":36581726.149359,"wallTimeMs":1795654788329,"positionDp":0,"rootHeightDp":742.1538696289062,"composerBottomDp":836.9231033325195},{"stage":"worklet","timeMs":36657688.281897,"wallTimeMs":1795654864291,"positionDp":303.69232177734375},{"stage":"frame","timeMs":36657695.483826,"wallTimeMs":1795654864298,"positionDp":303.69232177734375,"rootHeightDp":742.1538696289062,"composerBottomDp":533.2307815551758},{"stage":"jsBlock","timeMs":36702817.018958,"wallTimeMs":1795654908917,"positionDp":303.69232177734375}]
+11-26 09:01:51.323  3028  3953 I A0beef/#RNOH_JS: __█__ [RnohKeyboardProbe] [{"stage":"worklet","timeMs":36702847.743685,"wallTimeMs":1795654909450,"positionDp":0},{"stage":"frame","timeMs":36702851.34196,"wallTimeMs":1795654909454,"positionDp":0,"rootHeightDp":742.1538696289062,"composerBottomDp":836.9231033325195}]
+11-26 09:02:41.059  3028  3028 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=initialArea seq=1 timeNs=36754455833162 api=17 heightPx=0 topPx=0
+11-26 09:02:45.388  3028  3028 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=initialArea seq=1 timeNs=36758785690648 api=17 heightPx=0 topPx=0
+11-26 09:02:59.110  3028  3028 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=area seq=2 timeNs=36772506854504 api=17 heightPx=987 topPx=1733
+11-26 09:02:59.112  3028  3028 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=height seq=3 timeNs=36772509541808 api=17 heightPx=987 topPx=-1
+11-26 09:02:59.120  3028  3028 I A00000/RnohKeyboardProbe: stage=cppReceive seq=3 timeNs=36772511412095 tag=54 positionDp=303.692322
+11-26 09:02:59.125  3028  3028 I A00000/RnohKeyboardProbe: stage=cppEmit seq=3 timeNs=36772521736012 tag=54 positionDp=303.692322
+11-26 09:03:03.081  3028  3028 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=height seq=4 timeNs=36776478609426 api=17 heightPx=0 topPx=-1
+11-26 09:03:03.082  3028  3028 I A00000/RnohKeyboardProbe: stage=cppEmit seq=4 timeNs=36776479293954 tag=54 positionDp=0.000000
+11-26 09:03:03.082  3028  3028 I A00000/RnohKeyboardProbe: stage=cppReceive seq=4 timeNs=36776479050983 tag=54 positionDp=0.000000
+11-26 09:03:03.089  3028  3028 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=area seq=5 timeNs=36776485762474 api=17 heightPx=0 topPx=0
+11-26 09:03:07.273  3028  6833 I A0beef/#RNOH_JS: __█__ [RnohKeyboardProbe] [{"stage":"frame","timeMs":36761542.356648,"wallTimeMs":1795654968145,"positionDp":0,"rootHeightDp":836.923095703125,"composerBottomDp":836.923095703125},{"stage":"frame","timeMs":36761558.975444,"wallTimeMs":1795654968162,"positionDp":0,"rootHeightDp":742.1538696289062,"composerBottomDp":836.9231033325195},{"stage":"worklet","timeMs":36772525.119254,"wallTimeMs":1795654979128,"positionDp":303.69232177734375},{"stage":"frame","timeMs":36772527.343483,"wallTimeMs":1795654979130,"positionDp":303.69232177734375,"rootHeightDp":742.1538696289062,"composerBottomDp":533.2307815551758},{"stage":"worklet","timeMs":36776479.392049,"wallTimeMs":1795654983082,"positionDp":0}]
+11-26 09:03:07.273  3028  6833 I A0beef/#RNOH_JS: __█__ [RnohKeyboardProbe] [{"stage":"frame","timeMs":36776484.862554,"wallTimeMs":1795654983088,"positionDp":0,"rootHeightDp":742.1538696289062,"composerBottomDp":836.9231033325195},{"stage":"jsBlock","timeMs":36777272.57054,"wallTimeMs":1795654981373,"positionDp":0}]
+11-26 09:03:07.273  3028  6833 I A0beef/#RNOH_JS: __█__ [RnohKeyboardProbe] mode=none source=height count=7

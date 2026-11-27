@@ -1,0 +1,180 @@
+11-26 09:00:04.343  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=height seq=7 timeNs=176850461531 api=26 heightPx=1099 topPx=-1
+11-26 09:00:04.345  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=area seq=8 timeNs=176851714732 api=26 heightPx=1099 topPx=1661
+11-26 09:00:04.348  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=layout timeNs=176855494888 rootHeightVp=435.7142857142857
+11-26 09:00:05.392  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=height seq=9 timeNs=177899523935 api=26 heightPx=0 topPx=-1
+11-26 09:00:05.395  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=area seq=10 timeNs=177901800242 api=26 heightPx=0 topPx=0
+11-26 09:00:05.398  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=layout timeNs=177905300420 rootHeightVp=721.7142857142857
+11-26 09:00:06.487  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=height seq=11 timeNs=178994275892 api=26 heightPx=1099 topPx=-1
+11-26 09:00:06.488  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=area seq=12 timeNs=178994812751 api=26 heightPx=1099 topPx=1661
+11-26 09:00:06.491  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=layout timeNs=178997164864 rootHeightVp=435.7142857142857
+11-26 09:00:07.588  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=height seq=13 timeNs=180095390648 api=26 heightPx=0 topPx=-1
+11-26 09:00:07.590  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=layout timeNs=180097057526 rootHeightVp=721.7142857142857
+11-26 09:00:07.591  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=area seq=14 timeNs=180097918216 api=26 heightPx=0 topPx=0
+11-26 09:00:08.736  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=height seq=15 timeNs=181243179704 api=26 heightPx=1099 topPx=-1
+11-26 09:00:08.737  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=area seq=16 timeNs=181244334386 api=26 heightPx=1099 topPx=1661
+11-26 09:00:08.740  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=layout timeNs=181246951381 rootHeightVp=435.7142857142857
+11-26 09:00:09.837  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=height seq=17 timeNs=182344645243 api=26 heightPx=0 topPx=-1
+11-26 09:00:09.840  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=layout timeNs=182347272146 rootHeightVp=721.7142857142857
+11-26 09:00:09.841  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=area seq=18 timeNs=182348343627 api=26 heightPx=0 topPx=0
+11-26 09:00:10.978  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=height seq=19 timeNs=183485213896 api=26 heightPx=1099 topPx=-1
+11-26 09:00:10.979  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=area seq=20 timeNs=183486572247 api=26 heightPx=1099 topPx=1661
+11-26 09:00:10.983  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=layout timeNs=183489784503 rootHeightVp=435.7142857142857
+11-26 09:00:12.082  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=height seq=21 timeNs=184589369197 api=26 heightPx=0 topPx=-1
+11-26 09:00:12.085  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=layout timeNs=184592163305 rootHeightVp=721.7142857142857
+11-26 09:00:12.091  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=area seq=22 timeNs=184598432179 api=26 heightPx=0 topPx=0
+11-26 09:00:13.283  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=height seq=23 timeNs=185790016654 api=26 heightPx=1099 topPx=-1
+11-26 09:00:13.284  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=area seq=24 timeNs=185790964215 api=26 heightPx=1099 topPx=1661
+11-26 09:00:13.286  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=layout timeNs=185793284181 rootHeightVp=435.7142857142857
+11-26 09:00:14.327  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=height seq=25 timeNs=186833715964 api=26 heightPx=0 topPx=-1
+11-26 09:00:14.328  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=area seq=26 timeNs=186834747260 api=26 heightPx=0 topPx=0
+11-26 09:00:14.329  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=layout timeNs=186835744864 rootHeightVp=721.7142857142857
+11-26 09:00:15.418  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=height seq=27 timeNs=187925417688 api=26 heightPx=1099 topPx=-1
+11-26 09:00:15.419  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=area seq=28 timeNs=187926530615 api=26 heightPx=1099 topPx=1661
+11-26 09:00:15.422  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=layout timeNs=187929509183 rootHeightVp=435.7142857142857
+11-26 09:00:16.531  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=height seq=29 timeNs=189038463271 api=26 heightPx=0 topPx=-1
+11-26 09:00:16.534  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=layout timeNs=189041359765 rootHeightVp=721.7142857142857
+11-26 09:00:16.536  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=area seq=30 timeNs=189043261466 api=26 heightPx=0 topPx=0
+11-26 09:00:17.664  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=height seq=31 timeNs=190170725172 api=26 heightPx=1099 topPx=-1
+11-26 09:00:17.666  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=area seq=32 timeNs=190173235844 api=26 heightPx=1099 topPx=1661
+11-26 09:00:17.670  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=layout timeNs=190177390196 rootHeightVp=435.7142857142857
+11-26 09:00:18.720  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=height seq=33 timeNs=191227073728 api=26 heightPx=0 topPx=-1
+11-26 09:00:18.723  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=layout timeNs=191229718514 rootHeightVp=721.7142857142857
+11-26 09:00:18.726  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=area seq=34 timeNs=191232678962 api=26 heightPx=0 topPx=0
+11-26 09:00:19.850  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=height seq=35 timeNs=192357465203 api=26 heightPx=1099 topPx=-1
+11-26 09:00:19.852  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=area seq=36 timeNs=192358683646 api=26 heightPx=1099 topPx=1661
+11-26 09:00:19.854  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=layout timeNs=192361640479 rootHeightVp=435.7142857142857
+11-26 09:00:20.920  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=height seq=37 timeNs=193427472729 api=26 heightPx=0 topPx=-1
+11-26 09:00:20.925  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=layout timeNs=193432080776 rootHeightVp=721.7142857142857
+11-26 09:00:20.927  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=area seq=38 timeNs=193434080842 api=26 heightPx=0 topPx=0
+11-26 09:00:22.069  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=height seq=39 timeNs=194575705885 api=26 heightPx=1099 topPx=-1
+11-26 09:00:22.070  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=area seq=40 timeNs=194576855652 api=26 heightPx=1099 topPx=1661
+11-26 09:00:22.072  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=layout timeNs=194578877969 rootHeightVp=435.7142857142857
+11-26 09:00:23.200  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=height seq=41 timeNs=195707004760 api=26 heightPx=0 topPx=-1
+11-26 09:00:23.202  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=layout timeNs=195709647904 rootHeightVp=721.7142857142857
+11-26 09:00:23.204  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=area seq=42 timeNs=195711547508 api=26 heightPx=0 topPx=0
+11-26 09:00:24.367  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=height seq=43 timeNs=196874389063 api=26 heightPx=1099 topPx=-1
+11-26 09:00:24.368  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=area seq=44 timeNs=196874698167 api=26 heightPx=1099 topPx=1661
+11-26 09:00:24.371  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=layout timeNs=196877721473 rootHeightVp=435.7142857142857
+11-26 09:00:25.450  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=height seq=45 timeNs=197956943741 api=26 heightPx=0 topPx=-1
+11-26 09:00:25.451  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=area seq=46 timeNs=197957887313 api=26 heightPx=0 topPx=0
+11-26 09:00:25.453  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=layout timeNs=197960641715 rootHeightVp=721.7142857142857
+11-26 09:00:27.901  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=height seq=47 timeNs=200408516859 api=26 heightPx=1099 topPx=-1
+11-26 09:00:27.903  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=area seq=48 timeNs=200410650094 api=26 heightPx=1099 topPx=1661
+11-26 09:00:27.906  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=layout timeNs=200413260146 rootHeightVp=435.7142857142857
+11-26 09:00:28.972  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=height seq=49 timeNs=201479268818 api=26 heightPx=0 topPx=-1
+11-26 09:00:28.973  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=area seq=50 timeNs=201480194775 api=26 heightPx=0 topPx=0
+11-26 09:00:28.975  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=layout timeNs=201482114331 rootHeightVp=721.7142857142857
+11-26 09:00:30.116  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=height seq=51 timeNs=202623282837 api=26 heightPx=1099 topPx=-1
+11-26 09:00:30.117  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=area seq=52 timeNs=202624552261 api=26 heightPx=1099 topPx=1661
+11-26 09:00:30.124  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=layout timeNs=202631058719 rootHeightVp=435.7142857142857
+11-26 09:00:31.199  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=height seq=53 timeNs=203706351661 api=26 heightPx=0 topPx=-1
+11-26 09:00:31.205  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=layout timeNs=203711737903 rootHeightVp=721.7142857142857
+11-26 09:00:31.207  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=area seq=54 timeNs=203714345692 api=26 heightPx=0 topPx=0
+11-26 09:00:32.332  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=height seq=55 timeNs=204839530967 api=26 heightPx=1099 topPx=-1
+11-26 09:00:32.333  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=area seq=56 timeNs=204839993386 api=26 heightPx=1099 topPx=1661
+11-26 09:00:32.335  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=layout timeNs=204842176206 rootHeightVp=435.7142857142857
+11-26 09:00:33.368  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=height seq=57 timeNs=205874972082 api=26 heightPx=0 topPx=-1
+11-26 09:00:33.374  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=layout timeNs=205881115183 rootHeightVp=721.7142857142857
+11-26 09:00:33.376  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=area seq=58 timeNs=205882974539 api=26 heightPx=0 topPx=0
+11-26 09:00:34.546  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=height seq=59 timeNs=207053656835 api=26 heightPx=1099 topPx=-1
+11-26 09:00:34.548  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=area seq=60 timeNs=207054717594 api=26 heightPx=1099 topPx=1661
+11-26 09:00:34.550  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=layout timeNs=207057530907 rootHeightVp=435.7142857142857
+11-26 09:00:35.614  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=height seq=61 timeNs=208121440087 api=26 heightPx=0 topPx=-1
+11-26 09:00:35.615  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=area seq=62 timeNs=208122595520 api=26 heightPx=0 topPx=0
+11-26 09:00:35.619  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=layout timeNs=208126094384 rootHeightVp=721.7142857142857
+11-26 09:00:36.736  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=height seq=63 timeNs=209243026052 api=26 heightPx=1099 topPx=-1
+11-26 09:00:36.736  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=area seq=64 timeNs=209243261059 api=26 heightPx=1099 topPx=1661
+11-26 09:00:36.740  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=layout timeNs=209247613657 rootHeightVp=435.7142857142857
+11-26 09:00:37.790  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=height seq=65 timeNs=210297256158 api=26 heightPx=0 topPx=-1
+11-26 09:00:37.791  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=layout timeNs=210298581642 rootHeightVp=721.7142857142857
+11-26 09:00:37.793  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=area seq=66 timeNs=210299898790 api=26 heightPx=0 topPx=0
+11-26 09:00:38.989  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=height seq=67 timeNs=211496300427 api=26 heightPx=1099 topPx=-1
+11-26 09:00:39.000  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=area seq=68 timeNs=211506795236 api=26 heightPx=1099 topPx=1661
+11-26 09:00:39.002  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=layout timeNs=211509478755 rootHeightVp=435.7142857142857
+11-26 09:00:40.059  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=height seq=69 timeNs=212565754592 api=26 heightPx=0 topPx=-1
+11-26 09:00:40.059  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=area seq=70 timeNs=212566633476 api=26 heightPx=0 topPx=0
+11-26 09:00:40.062  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=layout timeNs=212569440618 rootHeightVp=721.7142857142857
+11-26 09:00:41.197  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=height seq=71 timeNs=213704624887 api=26 heightPx=1099 topPx=-1
+11-26 09:00:41.199  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=area seq=72 timeNs=213705731579 api=26 heightPx=1099 topPx=1661
+11-26 09:00:41.202  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=layout timeNs=213708788785 rootHeightVp=435.7142857142857
+11-26 09:00:42.259  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=height seq=73 timeNs=214766577110 api=26 heightPx=0 topPx=-1
+11-26 09:00:42.263  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=layout timeNs=214769899765 rootHeightVp=721.7142857142857
+11-26 09:00:42.265  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=area seq=74 timeNs=214772066172 api=26 heightPx=0 topPx=0
+11-26 09:00:43.407  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=height seq=75 timeNs=215913810701 api=26 heightPx=1099 topPx=-1
+11-26 09:00:43.409  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=area seq=76 timeNs=215915840882 api=26 heightPx=1099 topPx=1661
+11-26 09:00:43.412  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=layout timeNs=215918762144 rootHeightVp=435.7142857142857
+11-26 09:00:44.487  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=height seq=77 timeNs=216994288306 api=26 heightPx=0 topPx=-1
+11-26 09:00:44.489  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=layout timeNs=216996324019 rootHeightVp=721.7142857142857
+11-26 09:00:44.491  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=area seq=78 timeNs=216997997869 api=26 heightPx=0 topPx=0
+11-26 09:00:45.605  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=height seq=79 timeNs=218112040106 api=26 heightPx=1099 topPx=-1
+11-26 09:00:45.606  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=area seq=80 timeNs=218113662025 api=26 heightPx=1099 topPx=1661
+11-26 09:00:45.610  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=layout timeNs=218117543793 rootHeightVp=435.7142857142857
+11-26 09:00:46.660  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=height seq=81 timeNs=219166978736 api=26 heightPx=0 topPx=-1
+11-26 09:00:46.661  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=area seq=82 timeNs=219167993639 api=26 heightPx=0 topPx=0
+11-26 09:00:46.664  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=layout timeNs=219171178313 rootHeightVp=721.7142857142857
+11-26 09:00:47.791  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=height seq=83 timeNs=220298076389 api=26 heightPx=1099 topPx=-1
+11-26 09:00:47.795  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=area seq=84 timeNs=220301894372 api=26 heightPx=1099 topPx=1661
+11-26 09:00:47.797  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=layout timeNs=220303836676 rootHeightVp=435.7142857142857
+11-26 09:00:48.968  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=height seq=85 timeNs=221475445355 api=26 heightPx=0 topPx=-1
+11-26 09:00:48.981  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=layout timeNs=221488145042 rootHeightVp=721.7142857142857
+11-26 09:00:48.986  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=area seq=86 timeNs=221493045580 api=26 heightPx=0 topPx=0
+11-26 09:00:51.499  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=height seq=87 timeNs=224006507901 api=26 heightPx=1099 topPx=-1
+11-26 09:00:51.508  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=area seq=88 timeNs=224015098234 api=26 heightPx=1099 topPx=1661
+11-26 09:00:51.511  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=layout timeNs=224018094363 rootHeightVp=435.7142857142857
+11-26 09:00:52.568  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=height seq=89 timeNs=225075319680 api=26 heightPx=0 topPx=-1
+11-26 09:00:52.570  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=layout timeNs=225077180321 rootHeightVp=721.7142857142857
+11-26 09:00:52.579  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=area seq=90 timeNs=225085833943 api=26 heightPx=0 topPx=0
+11-26 09:00:53.710  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=height seq=91 timeNs=226216742566 api=26 heightPx=1099 topPx=-1
+11-26 09:00:53.710  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=area seq=92 timeNs=226217550533 api=26 heightPx=1099 topPx=1661
+11-26 09:00:53.713  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=layout timeNs=226220329010 rootHeightVp=435.7142857142857
+11-26 09:00:54.800  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=height seq=93 timeNs=227307343999 api=26 heightPx=0 topPx=-1
+11-26 09:00:54.801  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=area seq=94 timeNs=227308500522 api=26 heightPx=0 topPx=0
+11-26 09:00:54.804  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=layout timeNs=227311268825 rootHeightVp=721.7142857142857
+11-26 09:00:55.887  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=height seq=95 timeNs=228393974798 api=26 heightPx=1099 topPx=-1
+11-26 09:00:55.887  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=area seq=96 timeNs=228394516454 api=26 heightPx=1099 topPx=1661
+11-26 09:00:55.889  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=layout timeNs=228396044634 rootHeightVp=435.7142857142857
+11-26 09:00:56.992  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=height seq=97 timeNs=229499041549 api=26 heightPx=0 topPx=-1
+11-26 09:00:56.993  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=layout timeNs=229500380016 rootHeightVp=721.7142857142857
+11-26 09:00:56.994  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=area seq=98 timeNs=229501678023 api=26 heightPx=0 topPx=0
+11-26 09:00:58.118  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=height seq=99 timeNs=230625457225 api=26 heightPx=1099 topPx=-1
+11-26 09:00:58.119  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=area seq=100 timeNs=230626314802 api=26 heightPx=1099 topPx=1661
+11-26 09:00:58.125  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=layout timeNs=230632554036 rootHeightVp=435.7142857142857
+11-26 09:00:59.163  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=height seq=101 timeNs=231670302755 api=26 heightPx=0 topPx=-1
+11-26 09:00:59.164  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=area seq=102 timeNs=231671279840 api=26 heightPx=0 topPx=0
+11-26 09:00:59.166  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=layout timeNs=231673093600 rootHeightVp=721.7142857142857
+11-26 09:01:00.382  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=height seq=103 timeNs=232889188510 api=26 heightPx=1099 topPx=-1
+11-26 09:01:00.383  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=area seq=104 timeNs=232890517065 api=26 heightPx=1099 topPx=1661
+11-26 09:01:00.386  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=layout timeNs=232892956387 rootHeightVp=435.7142857142857
+11-26 09:01:01.466  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=height seq=105 timeNs=233972780778 api=26 heightPx=0 topPx=-1
+11-26 09:01:01.466  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=layout timeNs=233973687411 rootHeightVp=721.7142857142857
+11-26 09:01:01.472  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=area seq=106 timeNs=233979190855 api=26 heightPx=0 topPx=0
+11-26 09:01:02.596  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=height seq=107 timeNs=235103255757 api=26 heightPx=1099 topPx=-1
+11-26 09:01:02.598  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=area seq=108 timeNs=235104960430 api=26 heightPx=1099 topPx=1661
+11-26 09:01:02.606  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=layout timeNs=235112794656 rootHeightVp=435.7142857142857
+11-26 09:01:03.637  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=height seq=109 timeNs=236144562380 api=26 heightPx=0 topPx=-1
+11-26 09:01:03.642  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=layout timeNs=236149415071 rootHeightVp=721.7142857142857
+11-26 09:01:03.644  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=area seq=110 timeNs=236151059782 api=26 heightPx=0 topPx=0
+11-26 09:01:04.794  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=height seq=111 timeNs=237301489441 api=26 heightPx=1099 topPx=-1
+11-26 09:01:04.796  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=area seq=112 timeNs=237303477131 api=26 heightPx=1099 topPx=1661
+11-26 09:01:04.799  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=layout timeNs=237306546940 rootHeightVp=435.7142857142857
+11-26 09:01:05.923  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=height seq=113 timeNs=238430081478 api=26 heightPx=0 topPx=-1
+11-26 09:01:05.926  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=layout timeNs=238432848086 rootHeightVp=721.7142857142857
+11-26 09:01:05.927  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=area seq=114 timeNs=238434118024 api=26 heightPx=0 topPx=0
+11-26 09:01:07.137  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=height seq=115 timeNs=239643924241 api=26 heightPx=1099 topPx=-1
+11-26 09:01:07.140  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=area seq=116 timeNs=239647133362 api=26 heightPx=1099 topPx=1661
+11-26 09:01:07.146  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=layout timeNs=239653007982 rootHeightVp=435.7142857142857
+11-26 09:01:08.212  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=height seq=117 timeNs=240719051262 api=26 heightPx=0 topPx=-1
+11-26 09:01:08.215  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=layout timeNs=240721853042 rootHeightVp=721.7142857142857
+11-26 09:01:08.217  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=area seq=118 timeNs=240723707515 api=26 heightPx=0 topPx=0
+11-26 09:01:09.426  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=height seq=119 timeNs=241933285680 api=26 heightPx=1099 topPx=-1
+11-26 09:01:09.426  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=area seq=120 timeNs=241933586619 api=26 heightPx=1099 topPx=1661
+11-26 09:01:09.430  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=layout timeNs=241936915185 rootHeightVp=435.7142857142857
+11-26 09:01:10.508  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=height seq=121 timeNs=243014954410 api=26 heightPx=0 topPx=-1
+11-26 09:01:10.510  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=layout timeNs=243016752510 rootHeightVp=721.7142857142857
+11-26 09:01:10.514  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=area seq=122 timeNs=243021060875 api=26 heightPx=0 topPx=0
+11-26 09:01:11.767  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=height seq=123 timeNs=244274479255 api=26 heightPx=1099 topPx=-1
+11-26 09:01:11.770  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=area seq=124 timeNs=244277253768 api=26 heightPx=1099 topPx=1661
+11-26 09:01:11.774  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=layout timeNs=244280986110 rootHeightVp=435.7142857142857
+11-26 09:01:12.909  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=height seq=125 timeNs=245416159215 api=26 heightPx=0 topPx=-1
+11-26 09:01:12.911  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=layout timeNs=245418123701 rootHeightVp=721.7142857142857
+11-26 09:01:12.914  3169  3169 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=area seq=126 timeNs=245421530412 api=26 heightPx=0 topPx=0

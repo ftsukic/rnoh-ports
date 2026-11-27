@@ -1,0 +1,14 @@
+Starting project at apps/expo-harmony
+Expo Autolinking module resolution enabled
+Starting Metro Bundler
+
+Waiting on http://localhost:8037
+
+An update for expo is available: 57.0.31 → ~57.0.34
+8 other packages may need updating. Run npx expo install --check for details.
+Logs for your project will appear below.
+Harmony manifest: http://<metro-host>:8037/manifest?platform=harmony
+Harmony JS bundle: http://<metro-host>:8037/apps/expo-harmony/node_modules/expo-router/entry.bundle?platform=harmony&dev=true&hot=false&lazy=false&transform.routerRoot=app&transform.engine=hermes&transform.bytecode=0&unstable_transformProfile=hermes-stable
+Harmony launch link: expo-harmony://open?url=http%3A%2F%2F<metro-host>%3A8037%2Fmanifest%3Fplatform%3Dharmony
+
+› Logs for your project will appear below. Press Ctrl+C to exit.

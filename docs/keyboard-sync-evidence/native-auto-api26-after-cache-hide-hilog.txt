@@ -1,0 +1,220 @@
+11-26 14:14:27.535 22877 22877 I A00000/RnohKeyboardProbe: stage=cppEmit seq=28 timeNs=5764309749179 tag=54 positionDp=67.895927
+11-26 14:14:27.553 22877 22877 I A00000/RnohKeyboardProbe: stage=cppReceive seq=28 timeNs=5764327949424 tag=54 positionDp=104.048210
+11-26 14:14:27.554 22877 22877 I A00000/RnohKeyboardProbe: stage=cppAutoApply seq=28 timeNs=5764328430359 tag=54 positionDp=104.048210 translationDp=-104.048218 systemAvoids=0 focusedNow=1 cachedFocus=0 focusedBottomDp=693.714294
+11-26 14:14:27.554 22877 22877 I A00000/RnohKeyboardProbe: stage=cppEmit seq=28 timeNs=5764328449980 tag=54 positionDp=104.048210
+11-26 14:14:27.572 22877 22877 I A00000/RnohKeyboardProbe: stage=cppReceive seq=28 timeNs=5764346878291 tag=54 positionDp=136.648575
+11-26 14:14:27.572 22877 22877 I A00000/RnohKeyboardProbe: stage=cppAutoApply seq=28 timeNs=5764347029876 tag=54 positionDp=136.648575 translationDp=-136.648560 systemAvoids=0 focusedNow=1 cachedFocus=0 focusedBottomDp=693.714294
+11-26 14:14:27.572 22877 22877 I A00000/RnohKeyboardProbe: stage=cppEmit seq=28 timeNs=5764347040505 tag=54 positionDp=136.648575
+11-26 14:14:27.587 22877 22877 I A00000/RnohKeyboardProbe: stage=cppReceive seq=28 timeNs=5764361807595 tag=54 positionDp=168.056625
+11-26 14:14:27.587 22877 22877 I A00000/RnohKeyboardProbe: stage=cppAutoApply seq=28 timeNs=5764361968969 tag=54 positionDp=168.056625 translationDp=-168.056641 systemAvoids=0 focusedNow=1 cachedFocus=0 focusedBottomDp=693.714294
+11-26 14:14:27.587 22877 22877 I A00000/RnohKeyboardProbe: stage=cppEmit seq=28 timeNs=5764361983872 tag=54 positionDp=168.056625
+11-26 14:14:27.611 22877 22877 I A00000/RnohKeyboardProbe: stage=cppReceive seq=28 timeNs=5764385767065 tag=54 positionDp=195.420486
+11-26 14:14:27.611 22877 22877 I A00000/RnohKeyboardProbe: stage=cppAutoApply seq=28 timeNs=5764385948605 tag=54 positionDp=195.420486 translationDp=-195.420471 systemAvoids=0 focusedNow=1 cachedFocus=0 focusedBottomDp=693.714294
+11-26 14:14:27.611 22877 22877 I A00000/RnohKeyboardProbe: stage=cppEmit seq=28 timeNs=5764385960336 tag=54 positionDp=195.420486
+11-26 14:14:27.620 22877 22877 I A00000/RnohKeyboardProbe: stage=cppReceive seq=28 timeNs=5764394884306 tag=54 positionDp=217.382935
+11-26 14:14:27.620 22877 22877 I A00000/RnohKeyboardProbe: stage=cppAutoApply seq=28 timeNs=5764395178259 tag=54 positionDp=217.382935 translationDp=-217.382935 systemAvoids=0 focusedNow=1 cachedFocus=0 focusedBottomDp=693.714294
+11-26 14:14:27.620 22877 22877 I A00000/RnohKeyboardProbe: stage=cppEmit seq=28 timeNs=5764395210062 tag=54 positionDp=217.382935
+11-26 14:14:27.625  1453  1453 I A01c10/IMSAKIT: SCBIMFKeyboardPanelBar: [SCBKeyboard] getRightIcon this.isSmartClicked = false
+11-26 14:14:27.645 22877 22877 I A00000/RnohKeyboardProbe: stage=cppReceive seq=28 timeNs=5764419710869 tag=54 positionDp=236.918274
+11-26 14:14:27.645 22877 22877 I A00000/RnohKeyboardProbe: stage=cppAutoApply seq=28 timeNs=5764420039948 tag=54 positionDp=236.918274 translationDp=-236.918274 systemAvoids=0 focusedNow=1 cachedFocus=0 focusedBottomDp=693.714294
+11-26 14:14:27.645 22877 22877 I A00000/RnohKeyboardProbe: stage=cppEmit seq=28 timeNs=5764420075948 tag=54 positionDp=236.918274
+11-26 14:14:27.659 22877 22877 I A00000/RnohKeyboardProbe: stage=cppReceive seq=28 timeNs=5764433814902 tag=54 positionDp=252.941833
+11-26 14:14:27.659 22877 22877 I A00000/RnohKeyboardProbe: stage=cppAutoApply seq=28 timeNs=5764433965888 tag=54 positionDp=252.941833 translationDp=-252.941833 systemAvoids=0 focusedNow=1 cachedFocus=0 focusedBottomDp=693.714294
+11-26 14:14:27.659 22877 22877 I A00000/RnohKeyboardProbe: stage=cppEmit seq=28 timeNs=5764434079728 tag=54 positionDp=252.941833
+11-26 14:14:27.670 22877 22877 I A00000/RnohKeyboardProbe: stage=cppReceive seq=28 timeNs=5764444621737 tag=54 positionDp=265.927216
+11-26 14:14:27.670 22877 22877 I A00000/RnohKeyboardProbe: stage=cppAutoApply seq=28 timeNs=5764445055888 tag=54 positionDp=265.927216 translationDp=-265.927216 systemAvoids=0 focusedNow=1 cachedFocus=0 focusedBottomDp=693.714294
+11-26 14:14:27.670 22877 22877 I A00000/RnohKeyboardProbe: stage=cppEmit seq=28 timeNs=5764445077638 tag=54 positionDp=265.927216
+11-26 14:14:27.686 22877 22877 I A00000/RnohKeyboardProbe: stage=cppReceive seq=28 timeNs=5764461169625 tag=54 positionDp=275.797974
+11-26 14:14:27.686 22877 22877 I A00000/RnohKeyboardProbe: stage=cppAutoApply seq=28 timeNs=5764461306913 tag=54 positionDp=275.797974 translationDp=-275.797974 systemAvoids=0 focusedNow=1 cachedFocus=0 focusedBottomDp=693.714294
+11-26 14:14:27.686 22877 22877 I A00000/RnohKeyboardProbe: stage=cppEmit seq=28 timeNs=5764461318340 tag=54 positionDp=275.797974
+11-26 14:14:27.703 22877 22877 I A00000/RnohKeyboardProbe: stage=cppReceive seq=28 timeNs=5764477809367 tag=54 positionDp=284.207001
+11-26 14:14:27.703 22877 22877 I A00000/RnohKeyboardProbe: stage=cppAutoApply seq=28 timeNs=5764477979469 tag=54 positionDp=284.207001 translationDp=-284.207001 systemAvoids=0 focusedNow=1 cachedFocus=0 focusedBottomDp=693.714294
+11-26 14:14:27.704 22877 22877 I A00000/RnohKeyboardProbe: stage=cppEmit seq=28 timeNs=5764478733287 tag=54 positionDp=284.207001
+11-26 14:14:27.719 22877 22877 I A00000/RnohKeyboardProbe: stage=cppReceive seq=28 timeNs=5764493769730 tag=54 positionDp=290.857941
+11-26 14:14:27.719 22877 22877 I A00000/RnohKeyboardProbe: stage=cppAutoApply seq=28 timeNs=5764494175214 tag=54 positionDp=290.857941 translationDp=-290.857941 systemAvoids=0 focusedNow=1 cachedFocus=0 focusedBottomDp=693.714294
+11-26 14:14:27.719 22877 22877 I A00000/RnohKeyboardProbe: stage=cppEmit seq=28 timeNs=5764494238190 tag=54 positionDp=290.857941
+11-26 14:14:27.736 22877 22877 I A00000/RnohKeyboardProbe: stage=cppReceive seq=28 timeNs=5764511007673 tag=54 positionDp=295.814026
+11-26 14:14:27.736 22877 22877 I A00000/RnohKeyboardProbe: stage=cppAutoApply seq=28 timeNs=5764511131721 tag=54 positionDp=295.814026 translationDp=-295.814026 systemAvoids=0 focusedNow=1 cachedFocus=0 focusedBottomDp=693.714294
+11-26 14:14:27.736 22877 22877 I A00000/RnohKeyboardProbe: stage=cppEmit seq=28 timeNs=5764511142023 tag=54 positionDp=295.814026
+11-26 14:14:27.755 22877 22877 I A00000/RnohKeyboardProbe: stage=cppReceive seq=28 timeNs=5764529652239 tag=54 positionDp=299.965515
+11-26 14:14:27.755 22877 22877 I A00000/RnohKeyboardProbe: stage=cppAutoApply seq=28 timeNs=5764529785301 tag=54 positionDp=299.965515 translationDp=-299.965515 systemAvoids=0 focusedNow=1 cachedFocus=0 focusedBottomDp=693.714294
+11-26 14:14:27.755 22877 22877 I A00000/RnohKeyboardProbe: stage=cppEmit seq=28 timeNs=5764529797577 tag=54 positionDp=299.965515
+11-26 14:14:27.773 22877 22877 I A00000/RnohKeyboardProbe: stage=cppReceive seq=28 timeNs=5764547549750 tag=54 positionDp=303.199982
+11-26 14:14:27.773 22877 22877 I A00000/RnohKeyboardProbe: stage=cppAutoApply seq=28 timeNs=5764547696476 tag=54 positionDp=303.199982 translationDp=-303.199982 systemAvoids=0 focusedNow=1 cachedFocus=0 focusedBottomDp=693.714294
+11-26 14:14:27.773 22877 22877 I A00000/RnohKeyboardProbe: stage=cppEmit seq=28 timeNs=5764547708290 tag=54 positionDp=303.199982
+11-26 14:14:27.787 22877 22877 I A00000/RnohKeyboardProbe: stage=cppReceive seq=28 timeNs=5764562362103 tag=54 positionDp=305.710205
+11-26 14:14:27.788 22877 22877 I A00000/RnohKeyboardProbe: stage=cppAutoApply seq=28 timeNs=5764562559810 tag=54 positionDp=305.710205 translationDp=-305.710205 systemAvoids=0 focusedNow=1 cachedFocus=0 focusedBottomDp=693.714294
+11-26 14:14:27.788 22877 22877 I A00000/RnohKeyboardProbe: stage=cppEmit seq=28 timeNs=5764562582669 tag=54 positionDp=305.710205
+11-26 14:14:27.805 22877 22877 I A00000/RnohKeyboardProbe: stage=cppReceive seq=28 timeNs=5764579721389 tag=54 positionDp=307.550873
+11-26 14:14:27.807 22877 22877 I A00000/RnohKeyboardProbe: stage=cppAutoApply seq=28 timeNs=5764581418211 tag=54 positionDp=307.550873 translationDp=-307.550873 systemAvoids=0 focusedNow=1 cachedFocus=0 focusedBottomDp=693.714294
+11-26 14:14:27.807 22877 22877 I A00000/RnohKeyboardProbe: stage=cppEmit seq=28 timeNs=5764581520972 tag=54 positionDp=307.550873
+11-26 14:14:27.822 22877 22877 I A00000/RnohKeyboardProbe: stage=cppReceive seq=28 timeNs=5764596782488 tag=54 positionDp=309.071014
+11-26 14:14:27.822 22877 22877 I A00000/RnohKeyboardProbe: stage=cppAutoApply seq=28 timeNs=5764597198118 tag=54 positionDp=309.071014 translationDp=-309.071014 systemAvoids=0 focusedNow=1 cachedFocus=0 focusedBottomDp=693.714294
+11-26 14:14:27.822 22877 22877 I A00000/RnohKeyboardProbe: stage=cppEmit seq=28 timeNs=5764597249289 tag=54 positionDp=309.071014
+11-26 14:14:27.837 22877 22877 I A00000/RnohKeyboardProbe: stage=cppReceive seq=28 timeNs=5764611624342 tag=54 positionDp=310.240112
+11-26 14:14:27.837 22877 22877 I A00000/RnohKeyboardProbe: stage=cppAutoApply seq=28 timeNs=5764611966972 tag=54 positionDp=310.240112 translationDp=-310.240112 systemAvoids=0 focusedNow=1 cachedFocus=0 focusedBottomDp=693.714294
+11-26 14:14:27.837 22877 22877 I A00000/RnohKeyboardProbe: stage=cppEmit seq=28 timeNs=5764611985379 tag=54 positionDp=310.240112
+11-26 14:14:27.853 22877 22877 I A00000/RnohKeyboardProbe: stage=cppReceive seq=28 timeNs=5764628139235 tag=54 positionDp=311.090576
+11-26 14:14:27.853 22877 22877 I A00000/RnohKeyboardProbe: stage=cppAutoApply seq=28 timeNs=5764628293391 tag=54 positionDp=311.090576 translationDp=-311.090576 systemAvoids=0 focusedNow=1 cachedFocus=0 focusedBottomDp=693.714294
+11-26 14:14:27.853 22877 22877 I A00000/RnohKeyboardProbe: stage=cppEmit seq=28 timeNs=5764628306690 tag=54 positionDp=311.090576
+11-26 14:14:27.873 22877 22877 I A00000/RnohKeyboardProbe: stage=cppReceive seq=28 timeNs=5764647717971 tag=54 positionDp=311.787964
+11-26 14:14:27.873 22877 22877 I A00000/RnohKeyboardProbe: stage=cppAutoApply seq=28 timeNs=5764647940077 tag=54 positionDp=311.787964 translationDp=-311.787964 systemAvoids=0 focusedNow=1 cachedFocus=0 focusedBottomDp=693.714294
+11-26 14:14:27.873 22877 22877 I A00000/RnohKeyboardProbe: stage=cppEmit seq=28 timeNs=5764647971003 tag=54 positionDp=311.787964
+11-26 14:14:27.887 22877 22877 I A00000/RnohKeyboardProbe: stage=cppReceive seq=28 timeNs=5764661858600 tag=54 positionDp=312.320709
+11-26 14:14:27.887 22877 22877 I A00000/RnohKeyboardProbe: stage=cppAutoApply seq=28 timeNs=5764662018263 tag=54 positionDp=312.320709 translationDp=-312.320709 systemAvoids=0 focusedNow=1 cachedFocus=0 focusedBottomDp=693.714294
+11-26 14:14:27.887 22877 22877 I A00000/RnohKeyboardProbe: stage=cppEmit seq=28 timeNs=5764662058783 tag=54 positionDp=312.320709
+11-26 14:14:27.903 22877 22877 I A00000/RnohKeyboardProbe: stage=cppReceive seq=28 timeNs=5764677853210 tag=54 positionDp=312.726929
+11-26 14:14:27.903 22877 22877 I A00000/RnohKeyboardProbe: stage=cppAutoApply seq=28 timeNs=5764677981252 tag=54 positionDp=312.726929 translationDp=-312.726929 systemAvoids=0 focusedNow=1 cachedFocus=0 focusedBottomDp=693.714294
+11-26 14:14:27.903 22877 22877 I A00000/RnohKeyboardProbe: stage=cppEmit seq=28 timeNs=5764677991331 tag=54 positionDp=312.726929
+11-26 14:14:27.921 22877 22877 I A00000/RnohKeyboardProbe: stage=cppReceive seq=28 timeNs=5764695830227 tag=54 positionDp=313.020172
+11-26 14:14:27.921 22877 22877 I A00000/RnohKeyboardProbe: stage=cppAutoApply seq=28 timeNs=5764696037654 tag=54 positionDp=313.020172 translationDp=-313.020172 systemAvoids=0 focusedNow=1 cachedFocus=0 focusedBottomDp=693.714294
+11-26 14:14:27.921 22877 22877 I A00000/RnohKeyboardProbe: stage=cppEmit seq=28 timeNs=5764696051309 tag=54 positionDp=313.020172
+11-26 14:14:27.937 22877 22877 I A00000/RnohKeyboardProbe: stage=cppReceive seq=28 timeNs=5764711748424 tag=54 positionDp=313.259003
+11-26 14:14:27.937 22877 22877 I A00000/RnohKeyboardProbe: stage=cppAutoApply seq=28 timeNs=5764711924342 tag=54 positionDp=313.259003 translationDp=-313.259003 systemAvoids=0 focusedNow=1 cachedFocus=0 focusedBottomDp=693.714294
+11-26 14:14:27.937 22877 22877 I A00000/RnohKeyboardProbe: stage=cppEmit seq=28 timeNs=5764711933894 tag=54 positionDp=313.259003
+11-26 14:14:27.954 22877 22877 I A00000/RnohKeyboardProbe: stage=cppReceive seq=28 timeNs=5764729052741 tag=54 positionDp=313.440216
+11-26 14:14:27.954 22877 22877 I A00000/RnohKeyboardProbe: stage=cppAutoApply seq=28 timeNs=5764729270512 tag=54 positionDp=313.440216 translationDp=-313.440216 systemAvoids=0 focusedNow=1 cachedFocus=0 focusedBottomDp=693.714294
+11-26 14:14:27.954 22877 22877 I A00000/RnohKeyboardProbe: stage=cppEmit seq=28 timeNs=5764729282172 tag=54 positionDp=313.440216
+11-26 14:14:27.970 22877 22877 I A00000/RnohKeyboardProbe: stage=cppReceive seq=28 timeNs=5764745130416 tag=54 positionDp=313.570526
+11-26 14:14:27.970 22877 22877 I A00000/RnohKeyboardProbe: stage=cppAutoApply seq=28 timeNs=5764745356303 tag=54 positionDp=313.570526 translationDp=-313.570526 systemAvoids=0 focusedNow=1 cachedFocus=0 focusedBottomDp=693.714294
+11-26 14:14:27.970 22877 22877 I A00000/RnohKeyboardProbe: stage=cppEmit seq=28 timeNs=5764745379198 tag=54 positionDp=313.570526
+11-26 14:14:27.987 22877 22877 I A00000/RnohKeyboardProbe: stage=cppReceive seq=28 timeNs=5764761727192 tag=54 positionDp=313.676208
+11-26 14:14:27.987 22877 22877 I A00000/RnohKeyboardProbe: stage=cppAutoApply seq=28 timeNs=5764761941871 tag=54 positionDp=313.676208 translationDp=-313.676208 systemAvoids=0 focusedNow=1 cachedFocus=0 focusedBottomDp=693.714294
+11-26 14:14:27.987 22877 22877 I A00000/RnohKeyboardProbe: stage=cppEmit seq=28 timeNs=5764761966280 tag=54 positionDp=313.676208
+11-26 14:14:28.005 22877 22877 I A00000/RnohKeyboardProbe: stage=cppReceive seq=28 timeNs=5764779781910 tag=54 positionDp=313.756104
+11-26 14:14:28.005 22877 22877 I A00000/RnohKeyboardProbe: stage=cppAutoApply seq=28 timeNs=5764779994637 tag=54 positionDp=313.756104 translationDp=-313.756104 systemAvoids=0 focusedNow=1 cachedFocus=0 focusedBottomDp=693.714294
+11-26 14:14:28.005 22877 22877 I A00000/RnohKeyboardProbe: stage=cppEmit seq=28 timeNs=5764780009412 tag=54 positionDp=313.756104
+11-26 14:14:28.021 22877 22877 I A00000/RnohKeyboardProbe: stage=cppReceive seq=28 timeNs=5764795963907 tag=54 positionDp=313.816437
+11-26 14:14:28.021 22877 22877 I A00000/RnohKeyboardProbe: stage=cppAutoApply seq=28 timeNs=5764796142538 tag=54 positionDp=313.816437 translationDp=-313.816437 systemAvoids=0 focusedNow=1 cachedFocus=0 focusedBottomDp=693.714294
+11-26 14:14:28.021 22877 22877 I A00000/RnohKeyboardProbe: stage=cppEmit seq=28 timeNs=5764796244295 tag=54 positionDp=313.816437
+11-26 14:14:28.037 22877 22877 I A00000/RnohKeyboardProbe: stage=cppReceive seq=28 timeNs=5764811432370 tag=54 positionDp=313.859650
+11-26 14:14:28.037 22877 22877 I A00000/RnohKeyboardProbe: stage=cppAutoApply seq=28 timeNs=5764811647069 tag=54 positionDp=313.859650 translationDp=-313.859650 systemAvoids=0 focusedNow=1 cachedFocus=0 focusedBottomDp=693.714294
+11-26 14:14:28.037 22877 22877 I A00000/RnohKeyboardProbe: stage=cppEmit seq=28 timeNs=5764811671217 tag=54 positionDp=313.859650
+11-26 14:14:28.053 22877 22877 I A00000/RnohKeyboardProbe: stage=cppReceive seq=28 timeNs=5764827733899 tag=54 positionDp=313.894531
+11-26 14:14:28.053 22877 22877 I A00000/RnohKeyboardProbe: stage=cppAutoApply seq=28 timeNs=5764827961704 tag=54 positionDp=313.894531 translationDp=-313.894531 systemAvoids=0 focusedNow=1 cachedFocus=0 focusedBottomDp=693.714294
+11-26 14:14:28.053 22877 22877 I A00000/RnohKeyboardProbe: stage=cppEmit seq=28 timeNs=5764827981098 tag=54 positionDp=313.894531
+11-26 14:14:28.055  1453  1453 I A0420b/WMSKeyboard: [SCBKeyboardAnimate] finished, callingId: 58, isActive: true, animCnt: 0
+11-26 14:14:28.055  1453  1453 I A0420b/WMSKeyboard: [SCBKeyboardAnimate] notifyKeyboardAnimationCompleted, callingId: 58, isActive: true, animCnt: 0
+11-26 14:14:28.057 22877 22877 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=didShow seq=29 timeNs=5764832301332 api=26 heightPx=1099 topPx=1661
+11-26 14:14:28.058 22877 22877 I A00000/RnohKeyboardProbe: stage=cppReceive seq=29 timeNs=5764832572040 tag=54 positionDp=314.000000
+11-26 14:14:28.058 22877 22877 I A00000/RnohKeyboardProbe: stage=cppAutoApply seq=29 timeNs=5764832623594 tag=54 positionDp=314.000000 translationDp=-314.000000 systemAvoids=0 focusedNow=1 cachedFocus=0 focusedBottomDp=693.714294
+11-26 14:14:28.058 22877 22877 I A00000/RnohKeyboardProbe: stage=cppEmit seq=29 timeNs=5764832726830 tag=54 positionDp=314.000000
+11-26 14:15:14.298  1453  1453 W A04204/WMSScb: SCBKeyboardPanel sessionChangeCallback is null
+11-26 14:15:14.300  1453  1453 I A04204/WMSScb: LS-StateManager --> getLSStateInfo: SCBKeyboardManager lSState:-1, scenePanelState:0, eventType:-1, screenId:0, holdingHandStatus:1, screenInfo:{"isLandscape"false,"foldState"0},
+11-26 14:15:14.304  1453  1453 I A0420b/WMSKeyboard: [SCBKeyboard] changeKeyboardState, keyboardState: 1, isActive: false, callingId: 58
+11-26 14:15:14.307  1453  1453 I A04200/WINDOW: SCBScene: [SCBKeyboard] is scene session, id: 58
+11-26 14:15:14.311  1453  1453 I A01c10/IMSAKIT: SCBIMFKeyboardPanelBar: [SCBKeyboard] getRightIcon this.isSmartClicked = false
+11-26 14:15:14.312  1453  1453 I A0420b/WMSKeyboard: [SCBKeyboardAnimate] translate: 1099, keyboardOffset: 0, isActive: false, animCnt: 1
+11-26 14:15:14.314  1453  1453 I A04200/WINDOW: SCBScene: [SCBKeyboard] is scene session, id: 58
+11-26 14:15:14.315  1453  1453 I A04204/WMSScb: LS-StateManager --> getLSStateInfo: SCBKeyboardSession lSState:-1, scenePanelState:0, eventType:-1, screenId:0, holdingHandStatus:1, screenInfo:{"isLandscape"false,"foldState"0},
+11-26 14:15:14.315  1453  1453 I A04204/WMSScb: LS-StateManager --> getLSStateInfo: SCBKeyboardSession lSState:-1, scenePanelState:0, eventType:-1, screenId:0, holdingHandStatus:1, screenInfo:{"isLandscape"false,"foldState"0},
+11-26 14:15:14.318  1453  1453 I A04200/WINDOW: SCBScene: [SCBKeyboard] keyboard hiding, callingId: 0, animCnt: 1
+11-26 14:15:14.347 22877 22877 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=willHide seq=30 timeNs=5811118728615 api=26 heightPx=1099 topPx=2760
+11-26 14:15:14.347 22877 22877 I A00000/RnohKeyboardProbe: stage=cppReceive seq=30 timeNs=5811121842893 tag=54 positionDp=314.000000
+11-26 14:15:14.347 22877 22877 I A00000/RnohKeyboardProbe: stage=cppAutoApply seq=30 timeNs=5811121889271 tag=54 positionDp=314.000000 translationDp=-314.000000 systemAvoids=0 focusedNow=0 cachedFocus=1 focusedBottomDp=693.714294
+11-26 14:15:14.349 22877 22877 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=height seq=31 timeNs=5811123557740 api=26 heightPx=0 topPx=-1
+11-26 14:15:14.350 22877 22877 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=area seq=32 timeNs=5811124640032 api=26 heightPx=0 topPx=0
+11-26 14:15:14.352 22877 22877 I A00000/RnohKeyboardProbe: stage=cppReceive seq=32 timeNs=5811126831951 tag=54 positionDp=314.000000
+11-26 14:15:14.352 22877 22877 I A00000/RnohKeyboardProbe: stage=cppAutoApply seq=32 timeNs=5811126863967 tag=54 positionDp=314.000000 translationDp=-314.000000 systemAvoids=0 focusedNow=0 cachedFocus=1 focusedBottomDp=693.714294
+11-26 14:15:14.361 22877 22877 I A00000/RnohKeyboardProbe: stage=cppReceive seq=32 timeNs=5811135785250 tag=54 positionDp=298.810333
+11-26 14:15:14.361 22877 22877 I A00000/RnohKeyboardProbe: stage=cppAutoApply seq=32 timeNs=5811135973383 tag=54 positionDp=298.810333 translationDp=-298.810333 systemAvoids=0 focusedNow=0 cachedFocus=1 focusedBottomDp=693.714294
+11-26 14:15:14.361 22877 22877 I A00000/RnohKeyboardProbe: stage=cppEmit seq=32 timeNs=5811136035282 tag=54 positionDp=298.810333
+11-26 14:15:14.377 22877 22877 I A00000/RnohKeyboardProbe: stage=cppReceive seq=32 timeNs=5811151574746 tag=54 positionDp=267.299377
+11-26 14:15:14.377 22877 22877 I A00000/RnohKeyboardProbe: stage=cppAutoApply seq=32 timeNs=5811151925097 tag=54 positionDp=267.299377 translationDp=-267.299377 systemAvoids=0 focusedNow=0 cachedFocus=1 focusedBottomDp=693.714294
+11-26 14:15:14.377 22877 22877 I A00000/RnohKeyboardProbe: stage=cppEmit seq=32 timeNs=5811151980759 tag=54 positionDp=267.299377
+11-26 14:15:14.393 22877 22877 I A00000/RnohKeyboardProbe: stage=cppReceive seq=32 timeNs=5811168256965 tag=54 positionDp=230.131119
+11-26 14:15:14.393 22877 22877 I A00000/RnohKeyboardProbe: stage=cppAutoApply seq=32 timeNs=5811168384375 tag=54 positionDp=230.131119 translationDp=-230.131104 systemAvoids=0 focusedNow=0 cachedFocus=1 focusedBottomDp=693.714294
+11-26 14:15:14.394 22877 22877 I A00000/RnohKeyboardProbe: stage=cppEmit seq=32 timeNs=5811168395136 tag=54 positionDp=230.131119
+11-26 14:15:14.411 22877 22877 I A00000/RnohKeyboardProbe: stage=cppReceive seq=32 timeNs=5811185653491 tag=54 positionDp=193.570511
+11-26 14:15:14.411 22877 22877 I A00000/RnohKeyboardProbe: stage=cppAutoApply seq=32 timeNs=5811185828709 tag=54 positionDp=193.570511 translationDp=-193.570496 systemAvoids=0 focusedNow=0 cachedFocus=1 focusedBottomDp=693.714294
+11-26 14:15:14.411 22877 22877 I A00000/RnohKeyboardProbe: stage=cppEmit seq=32 timeNs=5811185850947 tag=54 positionDp=193.570511
+11-26 14:15:14.428 22877 22877 I A00000/RnohKeyboardProbe: stage=cppReceive seq=32 timeNs=5811202460862 tag=54 positionDp=161.863251
+11-26 14:15:14.428 22877 22877 I A00000/RnohKeyboardProbe: stage=cppAutoApply seq=32 timeNs=5811202818751 tag=54 positionDp=161.863251 translationDp=-161.863220 systemAvoids=0 focusedNow=0 cachedFocus=1 focusedBottomDp=693.714294
+11-26 14:15:14.428 22877 22877 I A00000/RnohKeyboardProbe: stage=cppEmit seq=32 timeNs=5811202841325 tag=54 positionDp=161.863251
+11-26 14:15:14.444 22877 22877 I A00000/RnohKeyboardProbe: stage=cppReceive seq=32 timeNs=5811219246879 tag=54 positionDp=132.070648
+11-26 14:15:14.445 22877 22877 I A00000/RnohKeyboardProbe: stage=cppAutoApply seq=32 timeNs=5811219610572 tag=54 positionDp=132.070648 translationDp=-132.070618 systemAvoids=0 focusedNow=0 cachedFocus=1 focusedBottomDp=693.714294
+11-26 14:15:14.445 22877 22877 I A00000/RnohKeyboardProbe: stage=cppEmit seq=32 timeNs=5811220339656 tag=54 positionDp=132.070648
+11-26 14:15:14.461 22877 22877 I A00000/RnohKeyboardProbe: stage=cppReceive seq=32 timeNs=5811236371083 tag=54 positionDp=106.577461
+11-26 14:15:14.462 22877 22877 I A00000/RnohKeyboardProbe: stage=cppAutoApply seq=32 timeNs=5811237280791 tag=54 positionDp=106.577461 translationDp=-106.577454 systemAvoids=0 focusedNow=0 cachedFocus=1 focusedBottomDp=693.714294
+11-26 14:15:14.462 22877 22877 I A00000/RnohKeyboardProbe: stage=cppEmit seq=32 timeNs=5811237340623 tag=54 positionDp=106.577461
+11-26 14:15:14.477 22877 22877 I A00000/RnohKeyboardProbe: stage=cppReceive seq=32 timeNs=5811251920759 tag=54 positionDp=85.231384
+11-26 14:15:14.478 22877 22877 I A00000/RnohKeyboardProbe: stage=cppAutoApply seq=32 timeNs=5811252734437 tag=54 positionDp=85.231384 translationDp=-85.231384 systemAvoids=0 focusedNow=0 cachedFocus=1 focusedBottomDp=693.714294
+11-26 14:15:14.478 22877 22877 I A00000/RnohKeyboardProbe: stage=cppEmit seq=32 timeNs=5811252763275 tag=54 positionDp=85.231384
+11-26 14:15:14.497 22877 22877 I A00000/RnohKeyboardProbe: stage=cppReceive seq=32 timeNs=5811272283324 tag=54 positionDp=68.587883
+11-26 14:15:14.498 22877 22877 I A00000/RnohKeyboardProbe: stage=cppAutoApply seq=32 timeNs=5811272523843 tag=54 positionDp=68.587883 translationDp=-68.587891 systemAvoids=0 focusedNow=0 cachedFocus=1 focusedBottomDp=693.714294
+11-26 14:15:14.498 22877 22877 I A00000/RnohKeyboardProbe: stage=cppEmit seq=32 timeNs=5811272541045 tag=54 positionDp=68.587883
+11-26 14:15:14.513 22877 22877 I A00000/RnohKeyboardProbe: stage=cppReceive seq=32 timeNs=5811287443457 tag=54 positionDp=54.112560
+11-26 14:15:14.513 22877 22877 I A00000/RnohKeyboardProbe: stage=cppAutoApply seq=32 timeNs=5811287662804 tag=54 positionDp=54.112560 translationDp=-54.112549 systemAvoids=0 focusedNow=0 cachedFocus=1 focusedBottomDp=693.714294
+11-26 14:15:14.513 22877 22877 I A00000/RnohKeyboardProbe: stage=cppEmit seq=32 timeNs=5811287674702 tag=54 positionDp=54.112560
+11-26 14:15:14.526 22877 22877 I A00000/RnohKeyboardProbe: stage=cppReceive seq=32 timeNs=5811301056228 tag=54 positionDp=42.457947
+11-26 14:15:14.526 22877 22877 I A00000/RnohKeyboardProbe: stage=cppAutoApply seq=32 timeNs=5811301251045 tag=54 positionDp=42.457947 translationDp=-42.457947 systemAvoids=0 focusedNow=0 cachedFocus=1 focusedBottomDp=693.714294
+11-26 14:15:14.526 22877 22877 I A00000/RnohKeyboardProbe: stage=cppEmit seq=32 timeNs=5811301294154 tag=54 positionDp=42.457947
+11-26 14:15:14.545 22877 22877 I A00000/RnohKeyboardProbe: stage=cppReceive seq=32 timeNs=5811319635465 tag=54 positionDp=33.645088
+11-26 14:15:14.545 22877 22877 I A00000/RnohKeyboardProbe: stage=cppAutoApply seq=32 timeNs=5811319762956 tag=54 positionDp=33.645088 translationDp=-33.645081 systemAvoids=0 focusedNow=0 cachedFocus=1 focusedBottomDp=693.714294
+11-26 14:15:14.545 22877 22877 I A00000/RnohKeyboardProbe: stage=cppEmit seq=32 timeNs=5811319774479 tag=54 positionDp=33.645088
+11-26 14:15:14.560 22877 22877 I A00000/RnohKeyboardProbe: stage=cppReceive seq=32 timeNs=5811335338859 tag=54 positionDp=26.170135
+11-26 14:15:14.561 22877 22877 I A00000/RnohKeyboardProbe: stage=cppAutoApply seq=32 timeNs=5811335481085 tag=54 positionDp=26.170135 translationDp=-26.170105 systemAvoids=0 focusedNow=0 cachedFocus=1 focusedBottomDp=693.714294
+11-26 14:15:14.561 22877 22877 I A00000/RnohKeyboardProbe: stage=cppEmit seq=32 timeNs=5811335493377 tag=54 positionDp=26.170135
+11-26 14:15:14.577 22877 22877 I A00000/RnohKeyboardProbe: stage=cppReceive seq=32 timeNs=5811352356722 tag=54 positionDp=20.280802
+11-26 14:15:14.578 22877 22877 I A00000/RnohKeyboardProbe: stage=cppAutoApply seq=32 timeNs=5811352508313 tag=54 positionDp=20.280802 translationDp=-20.280823 systemAvoids=0 focusedNow=0 cachedFocus=1 focusedBottomDp=693.714294
+11-26 14:15:14.578 22877 22877 I A00000/RnohKeyboardProbe: stage=cppEmit seq=32 timeNs=5811352544832 tag=54 positionDp=20.280802
+11-26 14:15:14.596 22877 22877 I A00000/RnohKeyboardProbe: stage=cppReceive seq=32 timeNs=5811370493365 tag=54 positionDp=15.665336
+11-26 14:15:14.596 22877 22877 I A00000/RnohKeyboardProbe: stage=cppAutoApply seq=32 timeNs=5811370627017 tag=54 positionDp=15.665336 translationDp=-15.665344 systemAvoids=0 focusedNow=0 cachedFocus=1 focusedBottomDp=693.714294
+11-26 14:15:14.596 22877 22877 I A00000/RnohKeyboardProbe: stage=cppEmit seq=32 timeNs=5811370637947 tag=54 positionDp=15.665336
+11-26 14:15:14.610 22877 22877 I A00000/RnohKeyboardProbe: stage=cppReceive seq=32 timeNs=5811385171474 tag=54 positionDp=12.252542
+11-26 14:15:14.610 22877 22877 I A00000/RnohKeyboardProbe: stage=cppAutoApply seq=32 timeNs=5811385306329 tag=54 positionDp=12.252542 translationDp=-12.252563 systemAvoids=0 focusedNow=0 cachedFocus=1 focusedBottomDp=693.714294
+11-26 14:15:14.610 22877 22877 I A00000/RnohKeyboardProbe: stage=cppEmit seq=32 timeNs=5811385315988 tag=54 positionDp=12.252542
+11-26 14:15:14.627 22877 22877 I A00000/RnohKeyboardProbe: stage=cppReceive seq=32 timeNs=5811401732534 tag=54 positionDp=9.413007
+11-26 14:15:14.627 22877 22877 I A00000/RnohKeyboardProbe: stage=cppAutoApply seq=32 timeNs=5811401860214 tag=54 positionDp=9.413007 translationDp=-9.413025 systemAvoids=0 focusedNow=0 cachedFocus=1 focusedBottomDp=693.714294
+11-26 14:15:14.627 22877 22877 I A00000/RnohKeyboardProbe: stage=cppEmit seq=32 timeNs=5811401869851 tag=54 positionDp=9.413007
+11-26 14:15:14.644 22877 22877 I A00000/RnohKeyboardProbe: stage=cppReceive seq=32 timeNs=5811418718418 tag=54 positionDp=7.214254
+11-26 14:15:14.646 22877 22877 I A00000/RnohKeyboardProbe: stage=cppAutoApply seq=32 timeNs=5811420696942 tag=54 positionDp=7.214254 translationDp=-7.214233 systemAvoids=0 focusedNow=0 cachedFocus=1 focusedBottomDp=693.714294
+11-26 14:15:14.646 22877 22877 I A00000/RnohKeyboardProbe: stage=cppEmit seq=32 timeNs=5811420880456 tag=54 positionDp=7.214254
+11-26 14:15:14.660 22877 22877 I A00000/RnohKeyboardProbe: stage=cppReceive seq=32 timeNs=5811435333811 tag=54 positionDp=5.517106
+11-26 14:15:14.661 22877 22877 I A00000/RnohKeyboardProbe: stage=cppAutoApply seq=32 timeNs=5811435711017 tag=54 positionDp=5.517106 translationDp=-5.517090 systemAvoids=0 focusedNow=0 cachedFocus=1 focusedBottomDp=693.714294
+11-26 14:15:14.661 22877 22877 I A00000/RnohKeyboardProbe: stage=cppEmit seq=32 timeNs=5811436214632 tag=54 positionDp=5.517106
+11-26 14:15:14.678 22877 22877 I A00000/RnohKeyboardProbe: stage=cppReceive seq=32 timeNs=5811453325967 tag=54 positionDp=4.278545
+11-26 14:15:14.679 22877 22877 I A00000/RnohKeyboardProbe: stage=cppAutoApply seq=32 timeNs=5811453566001 tag=54 positionDp=4.278545 translationDp=-4.278564 systemAvoids=0 focusedNow=0 cachedFocus=1 focusedBottomDp=693.714294
+11-26 14:15:14.679 22877 22877 I A00000/RnohKeyboardProbe: stage=cppEmit seq=32 timeNs=5811453807841 tag=54 positionDp=4.278545
+11-26 14:15:14.694 22877 22877 I A00000/RnohKeyboardProbe: stage=cppReceive seq=32 timeNs=5811468501844 tag=54 positionDp=3.259971
+11-26 14:15:14.694 22877 22877 I A00000/RnohKeyboardProbe: stage=cppAutoApply seq=32 timeNs=5811468709768 tag=54 positionDp=3.259971 translationDp=-3.259949 systemAvoids=0 focusedNow=0 cachedFocus=1 focusedBottomDp=693.714294
+11-26 14:15:14.694 22877 22877 I A00000/RnohKeyboardProbe: stage=cppEmit seq=32 timeNs=5811468746492 tag=54 positionDp=3.259971
+11-26 14:15:14.711 22877 22877 I A00000/RnohKeyboardProbe: stage=cppReceive seq=32 timeNs=5811485509995 tag=54 positionDp=2.479736
+11-26 14:15:14.711 22877 22877 I A00000/RnohKeyboardProbe: stage=cppAutoApply seq=32 timeNs=5811485682588 tag=54 positionDp=2.479736 translationDp=-2.479736 systemAvoids=0 focusedNow=0 cachedFocus=1 focusedBottomDp=693.714294
+11-26 14:15:14.711 22877 22877 I A00000/RnohKeyboardProbe: stage=cppEmit seq=32 timeNs=5811485743873 tag=54 positionDp=2.479736
+11-26 14:15:14.728 22877 22877 I A00000/RnohKeyboardProbe: stage=cppReceive seq=32 timeNs=5811502459524 tag=54 positionDp=1.914140
+11-26 14:15:14.728 22877 22877 I A00000/RnohKeyboardProbe: stage=cppAutoApply seq=32 timeNs=5811502590633 tag=54 positionDp=1.914140 translationDp=-1.914124 systemAvoids=0 focusedNow=0 cachedFocus=1 focusedBottomDp=693.714294
+11-26 14:15:14.728 22877 22877 I A00000/RnohKeyboardProbe: stage=cppEmit seq=32 timeNs=5811502601074 tag=54 positionDp=1.914140
+11-26 14:15:14.745 22877 22877 I A00000/RnohKeyboardProbe: stage=cppReceive seq=32 timeNs=5811519862862 tag=54 positionDp=1.451822
+11-26 14:15:14.745 22877 22877 I A00000/RnohKeyboardProbe: stage=cppAutoApply seq=32 timeNs=5811519985732 tag=54 positionDp=1.451822 translationDp=-1.451843 systemAvoids=0 focusedNow=0 cachedFocus=1 focusedBottomDp=693.714294
+11-26 14:15:14.745 22877 22877 I A00000/RnohKeyboardProbe: stage=cppEmit seq=32 timeNs=5811519996971 tag=54 positionDp=1.451822
+11-26 14:15:14.762 22877 22877 I A00000/RnohKeyboardProbe: stage=cppReceive seq=32 timeNs=5811536495943 tag=54 positionDp=1.099707
+11-26 14:15:14.762 22877 22877 I A00000/RnohKeyboardProbe: stage=cppAutoApply seq=32 timeNs=5811537056402 tag=54 positionDp=1.099707 translationDp=-1.099731 systemAvoids=0 focusedNow=0 cachedFocus=1 focusedBottomDp=693.714294
+11-26 14:15:14.762 22877 22877 I A00000/RnohKeyboardProbe: stage=cppEmit seq=32 timeNs=5811537107788 tag=54 positionDp=1.099707
+11-26 14:15:14.779 22877 22877 I A00000/RnohKeyboardProbe: stage=cppReceive seq=32 timeNs=5811554106592 tag=54 positionDp=0.831967
+11-26 14:15:14.779 22877 22877 I A00000/RnohKeyboardProbe: stage=cppAutoApply seq=32 timeNs=5811554340965 tag=54 positionDp=0.831967 translationDp=-0.831970 systemAvoids=0 focusedNow=0 cachedFocus=1 focusedBottomDp=693.714294
+11-26 14:15:14.779 22877 22877 I A00000/RnohKeyboardProbe: stage=cppEmit seq=32 timeNs=5811554371422 tag=54 positionDp=0.831967
+11-26 14:15:14.795 22877 22877 I A00000/RnohKeyboardProbe: stage=cppReceive seq=32 timeNs=5811569942936 tag=54 positionDp=0.639157
+11-26 14:15:14.795 22877 22877 I A00000/RnohKeyboardProbe: stage=cppAutoApply seq=32 timeNs=5811570077808 tag=54 positionDp=0.639157 translationDp=-0.639160 systemAvoids=0 focusedNow=0 cachedFocus=1 focusedBottomDp=693.714294
+11-26 14:15:14.795 22877 22877 I A00000/RnohKeyboardProbe: stage=cppEmit seq=32 timeNs=5811570117695 tag=54 positionDp=0.639157
+11-26 14:15:14.811 22877 22877 I A00000/RnohKeyboardProbe: stage=cppReceive seq=32 timeNs=5811586057961 tag=54 positionDp=0.482503
+11-26 14:15:14.811 22877 22877 I A00000/RnohKeyboardProbe: stage=cppAutoApply seq=32 timeNs=5811586200525 tag=54 positionDp=0.482503 translationDp=-0.482483 systemAvoids=0 focusedNow=0 cachedFocus=1 focusedBottomDp=693.714294
+11-26 14:15:14.811 22877 22877 I A00000/RnohKeyboardProbe: stage=cppEmit seq=32 timeNs=5811586240541 tag=54 positionDp=0.482503
+11-26 14:15:14.828 22877 22877 I A00000/RnohKeyboardProbe: stage=cppReceive seq=32 timeNs=5811602907740 tag=54 positionDp=0.363878
+11-26 14:15:14.828 22877 22877 I A00000/RnohKeyboardProbe: stage=cppAutoApply seq=32 timeNs=5811603087085 tag=54 positionDp=0.363878 translationDp=-0.363892 systemAvoids=0 focusedNow=0 cachedFocus=1 focusedBottomDp=693.714294
+11-26 14:15:14.828 22877 22877 I A00000/RnohKeyboardProbe: stage=cppEmit seq=32 timeNs=5811603150662 tag=54 positionDp=0.363878
+11-26 14:15:14.845 22877 22877 I A00000/RnohKeyboardProbe: stage=cppReceive seq=32 timeNs=5811620037672 tag=54 positionDp=0.278770
+11-26 14:15:14.846 22877 22877 I A00000/RnohKeyboardProbe: stage=cppAutoApply seq=32 timeNs=5811620451876 tag=54 positionDp=0.278770 translationDp=-0.278748 systemAvoids=0 focusedNow=0 cachedFocus=1 focusedBottomDp=693.714294
+11-26 14:15:14.846 22877 22877 I A00000/RnohKeyboardProbe: stage=cppEmit seq=32 timeNs=5811620498821 tag=54 positionDp=0.278770
+11-26 14:15:14.850  1453  1453 I A0420b/WMSKeyboard: [SCBKeyboardAnimate] finished, callingId: 58, isActive: false, animCnt: 0
+11-26 14:15:14.851  1453  1453 I A0420b/WMSKeyboard: [SCBKeyboardAnimate] notifyKeyboardAnimationCompleted, callingId: 58, isActive: false, animCnt: 0
+11-26 14:15:14.851 22877 22877 I C0420b/WMSKeyboard: OnKeyboardDidHide: Called
+11-26 14:15:14.852 22877 22877 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=didHide seq=33 timeNs=5811626587669 api=26 heightPx=0 topPx=-1
+11-26 14:15:14.852 22877 22877 I A00000/RnohKeyboardProbe: stage=cppReceive seq=33 timeNs=5811627178083 tag=54 positionDp=0.000000
+11-26 14:15:14.852 22877 22877 I A00000/RnohKeyboardProbe: stage=cppAutoApply seq=33 timeNs=5811627243846 tag=54 positionDp=0.000000 translationDp=0.000000 systemAvoids=0 focusedNow=0 cachedFocus=0 focusedBottomDp=0.000000
+11-26 14:15:14.853 22877 22877 I A00000/RnohKeyboardProbe: stage=cppEmit seq=33 timeNs=5811627409717 tag=54 positionDp=0.000000
+11-26 14:15:14.866  1453  1453 I A04200/WINDOW: SCBScene: [SCBKeyboard] persistentId 58 isKeyboardEnableShow change false
+11-26 14:15:14.867  1453  1453 I C01406/RSNode: RSNode::RemoveChild, Id: 6240587482259, SurfaceNode:[Id: 6240587481892, name: SCBKeyboardPanel]
+11-26 14:15:14.867  1453  1453 I C0393b/AceWindowScene: [(100000:100000:scope)] OnDetachFromFrameNode id: 29, node id: 3771, type: 2134, name: SCBKeyboardPanel
+11-26 14:15:14.879   688   688 I C01406/OHOS::RS: RSSurfaceRenderNode:SetIsOnTheTree, node:[name: SCBKeyboardPanel, id: 6240587481892], on tree: 0, nodeType: 1, uniqueId: 2954937499676, screenNodeId: 0
+11-26 14:15:14.884  1453  1941 I C04217/WMSAttribute: Visibility changed, size: 2, WindowVisibilityInfos [name, winId, visibleState]: [SCBKeyboardPanel, 29, 2], [softKeyboard1, 72, 2],

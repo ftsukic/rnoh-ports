@@ -1,0 +1,3 @@
+$ expo-harmony start --port 8037
+
+Development build: Unable to determine the default URI scheme for deep linking into the app. Ensure that the expo-dev-client package is installed.

@@ -1,0 +1,25 @@
+11-26 16:57:01.997 20977 20977 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=area seq=2 timeNs=65215331338257 api=17 heightPx=987 topPx=1733
+11-26 16:57:02.075 20977 20977 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=height seq=3 timeNs=65215410479712 api=17 heightPx=987 topPx=-1
+11-26 16:57:02.089 20977 20977 I A00000/RnohKeyboardProbe: stage=cppReceive seq=3 timeNs=65215423877701 tag=54 positionDp=303.692322
+11-26 16:57:02.107 20977 20977 I A00000/RnohKeyboardProbe: stage=cppEmit seq=3 timeNs=65215442418919 tag=54 positionDp=303.692322
+11-26 16:57:04.595 20977 20977 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=height seq=4 timeNs=65217929673112 api=17 heightPx=0 topPx=-1
+11-26 16:57:04.597 20977 20977 I A00000/RnohKeyboardProbe: stage=cppReceive seq=4 timeNs=65217932153501 tag=54 positionDp=0.000000
+11-26 16:57:04.600 20977 20977 I A00000/RnohKeyboardProbe: stage=cppEmit seq=4 timeNs=65217934787866 tag=54 positionDp=0.000000
+11-26 16:57:04.609 20977 20977 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=area seq=5 timeNs=65217944182436 api=17 heightPx=0 topPx=0
+11-26 16:57:05.812 20977 20977 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=area seq=6 timeNs=65219147393332 api=17 heightPx=987 topPx=1733
+11-26 16:57:05.816 20977 20977 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=height seq=7 timeNs=65219150696984 api=17 heightPx=987 topPx=-1
+11-26 16:57:05.816 20977 20977 I A00000/RnohKeyboardProbe: stage=cppReceive seq=7 timeNs=65219151536876 tag=54 positionDp=303.692322
+11-26 16:57:05.817 20977 20977 I A00000/RnohKeyboardProbe: stage=cppEmit seq=7 timeNs=65219152013374 tag=54 positionDp=303.692322
+11-26 16:57:09.137 20977 20977 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=height seq=8 timeNs=65222472562343 api=17 heightPx=0 topPx=-1
+11-26 16:57:09.139 20977 20977 I A00000/RnohKeyboardProbe: stage=cppReceive seq=8 timeNs=65222474441704 tag=54 positionDp=0.000000
+11-26 16:57:09.140 20977 20977 I A00000/RnohKeyboardProbe: stage=cppEmit seq=8 timeNs=65222474771798 tag=54 positionDp=0.000000
+11-26 16:57:09.151 20977 20977 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=area seq=9 timeNs=65222486063808 api=17 heightPx=0 topPx=0
+11-26 17:00:20.403  1778  1778 I A01b09/RECENT: RecentPanel --> [SCBMain]onStartSceneFromOther com.ftsukic.rnohkeyboardprobe12/entry/EntryAbility(persistentId: 44)(containerId: 11) notShowSessionDestroy
+11-26 17:00:20.406  1778  1778 I A04200/WINDOW: SCBSceneContainerSession --> [SCBSceneContainerSession]set border radius from 36 to 36.       reason: init, extra info: com.ftsukic.rnohkeyboardprobe12/entry/EntryAbility(persistentId: 44)(containerId: 11)
+11-26 17:00:22.126 31415 31415 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=initialArea seq=1 timeNs=65415460852492 api=17 heightPx=0 topPx=0
+11-26 17:01:21.509 31415 31415 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=area seq=2 timeNs=65474844114933 api=17 heightPx=987 topPx=1733
+11-26 17:01:21.511 31415 31415 I A03d00/JSAPP: [RnohKeyboardProbe] stage=window source=height seq=3 timeNs=65474846487535 api=17 heightPx=987 topPx=-1
+11-26 17:01:21.513 31415 31415 I A00000/RnohKeyboardProbe: stage=cppReceive seq=3 timeNs=65474847630372 tag=54 positionDp=303.692322
+11-26 17:01:21.515 31415 31415 I A00000/RnohKeyboardProbe: stage=cppEmit seq=3 timeNs=65474850212652 tag=54 positionDp=303.692322
+11-26 17:01:48.686 31415 32188 I A0beef/#RNOH_JS: __█__ [RnohKeyboardProbe] mode=resize source=height count=4
+11-26 17:01:48.687 31415 32188 I A0beef/#RNOH_JS: __█__ [RnohKeyboardProbe] [{"stage":"frame","timeMs":65418640.066006,"wallTimeMs":1795683625305,"positionDp":0,"rootHeightDp":836.923095703125,"composerBottomDp":836.923095703125},{"stage":"frame","timeMs":65418701.076046,"wallTimeMs":1795683625366,"positionDp":0,"rootHeightDp":742.1538696289062,"composerBottomDp":836.9231033325195},{"stage":"worklet","timeMs":65474853.282842,"wallTimeMs":1795683681518,"positionDp":303.69232177734375},{"stage":"frame","timeMs":65474864.603886,"wallTimeMs":1795683681530,"positionDp":303.69232177734375,"rootHeightDp":438.4615478515625,"composerBottomDp":533.2307815551758}]
