@@ -1,0 +1,63 @@
+{
+  "name": "expo-harmony-example",
+  "version": "0.0.0",
+  "private": true,
+  "main": "expo-router/entry",
+  "engines": {
+    "node": "^24.3.0 || >=26"
+  },
+  "scripts": {
+    "start": "expo-harmony start --port 8037",
+    "start:harmony": "expo-harmony start --port 8037",
+    "run:harmony": "expo-harmony run --port 8037",
+    "prebuild:harmony": "expo-harmony prebuild",
+    "check:harmony": "expo-harmony prebuild . --check",
+    "build:harmony-hap": "powershell -NoProfile -ExecutionPolicy Bypass -File ./scripts/build-harmony-hap.ps1",
+    "doctor:harmony": "expo-harmony doctor",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@babel/core": "7.29.7",
+    "@expo-harmony/cli": "57.0.31-harmony.1",
+    "@expo-harmony/config-plugins": "57.0.10-harmony.1",
+    "@expo-harmony/expo": "57.0.30-harmony.1",
+    "@expo-harmony/expo-asset": "57.0.20-harmony.1",
+    "@expo-harmony/expo-constants": "57.0.22-harmony.1",
+    "@expo-harmony/expo-linking": "57.0.13-harmony.1",
+    "@expo-harmony/expo-modules-autolinking": "57.0.16-harmony.1",
+    "@expo-harmony/expo-modules-core": "57.0.23-harmony.1",
+    "@expo-harmony/expo-router": "57.0.29-harmony.1",
+    "@expo-harmony/expo-splash-screen": "57.0.10-harmony.1",
+    "@expo-harmony/metro-config": "57.0.13-harmony.1",
+    "@expo-harmony/prebuild-config": "57.0.19-harmony.1",
+    "@expo/metro-config": "~57.0.13",
+    "@expo/metro-runtime": "57.0.19",
+    "@ftsukic/rnoh-keyboard-insets": "workspace:*",
+    "@react-native-oh/react-native-harmony": "0.86.1",
+    "@react-native-oh/react-native-harmony-cli": "0.86.1",
+    "@react-native-ohos/react-native-reanimated": "4.1.0-beta.1",
+    "@react-native/metro-config": "0.86.3",
+    "expo": "57.0.31",
+    "expo-asset": "57.0.20",
+    "expo-constants": "57.0.25",
+    "expo-linking": "57.0.14",
+    "expo-modules-core": "57.0.24",
+    "expo-router": "57.0.32",
+    "expo-splash-screen": "57.0.10",
+    "hermes-compiler": "250829098.0.17",
+    "metro": "0.84.3",
+    "metro-config": "0.84.3",
+    "react": "19.2.3",
+    "react-dom": "19.2.3",
+    "react-native": "0.86.3",
+    "react-native-reanimated": "4.5.3",
+    "react-native-safe-area-context": "5.6.2",
+    "react-native-screens": "4.26.2",
+    "react-native-worklets": "0.11.4"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.0",
+    "babel-preset-expo": "57.0.17",
+    "typescript": "6.0.3"
+  }
+}

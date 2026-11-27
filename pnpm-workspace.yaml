@@ -1,3 +1,24 @@
 packages:
   - packages/*
   - apps/*
+minimumReleaseAgeExclude:
+  - '@expo-harmony/cli@57.0.31-harmony.1'
+  - '@expo-harmony/config-plugins@57.0.10-harmony.1'
+  - '@expo-harmony/expo-asset@57.0.20-harmony.1'
+  - '@expo-harmony/expo-build-properties@57.0.22-harmony.1'
+  - '@expo-harmony/expo-constants@57.0.22-harmony.1'
+  - '@expo-harmony/expo-linking@57.0.13-harmony.1'
+  - '@expo-harmony/expo-modules-autolinking@57.0.16-harmony.1'
+  - '@expo-harmony/expo-modules-core@57.0.23-harmony.1'
+  - '@expo-harmony/expo-router@57.0.29-harmony.1'
+  - '@expo-harmony/expo-splash-screen@57.0.10-harmony.1'
+  - '@expo-harmony/expo@57.0.30-harmony.1'
+  - '@expo-harmony/expo__config@57.0.10-harmony.1'
+  - '@expo-harmony/metro-config@57.0.13-harmony.1'
+  - '@expo-harmony/prebuild-config@57.0.19-harmony.1'
+  - '@expo-harmony/template@57.0.0-harmony.1'
+  - '@expo/metro-runtime@57.0.19'
+  - expo-constants@57.0.25
+  - expo-router@57.0.32
+patchedDependencies:
+  '@expo-harmony/expo-router@57.0.29-harmony.1': patches/@expo-harmony__expo-router@57.0.29-harmony.1.patch

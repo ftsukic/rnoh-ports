@@ -1,0 +1,36 @@
+{
+  "expo": {
+    "name": "Keyboard Insets 示例",
+    "slug": "rnoh-keyboard-insets-expo-harmony",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "rnohkeyboardinsets",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "jsEngine": "hermes",
+    "experiments": {
+      "outOfTreePlatforms": true,
+      "typedRoutes": true
+    },
+    "platforms": [
+      "harmony"
+    ],
+    "plugins": [
+      "expo-router",
+      "@expo-harmony/expo-asset",
+      "@expo-harmony/expo-constants",
+      "expo-splash-screen",
+      "@expo-harmony/expo-splash-screen",
+      "@expo-harmony/prebuild-config"
+    ],
+    "harmony": {
+      "bundleName": "com.ftsukic.rnohkeyboardinsets",
+      "compatibleSdkVersion": 17,
+      "targetSdkVersion": "26.0.0",
+      "label": "Keyboard Insets 示例",
+      "versionCode": 1,
+      "backgroundColor": "#F5F7FA",
+      "userInterfaceStyle": "light"
+    }
+  }
+}
