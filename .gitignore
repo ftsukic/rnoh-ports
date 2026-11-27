@@ -14,6 +14,8 @@ coverage/
 *.hap
 *.hsp
 *.har
+!/packages/rnoh-keyboard-insets/harmony/keyboard_insets.har
+/apps/expo-harmony/harmony/
 
 # Android / iOS
 .gradle/
