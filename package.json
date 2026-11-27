@@ -1,11 +1,18 @@
 {
   "name": "rnoh-ports",
-  "version": "0.0.0",
+  "version": "1.0.0",
   "private": true,
   "description": "React Native OpenHarmony ports and native adaptations",
   "packageManager": "pnpm@12.16.1",
   "engines": {
     "node": "^24.3.0 || >=26",
     "pnpm": ">=12"
+  },
+  "devDependencies": {
+    "eslint": "9.39.4",
+    "typescript-eslint": "8.61.0"
+  },
+  "scripts": {
+    "lint:keyboard": "eslint apps/expo-harmony/app apps/expo-harmony/src packages/rnoh-keyboard-insets/src"
   }
 }
